@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langgraph-router-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "faiss-cpu>=1.13.2",
+    "langchain>=1.2.18",
+    "langchain-community>=0.4.1",
+    "langchain-ollama>=0.2.2",
+    "langchain-text-splitters>=0.0.2",
+    "langgraph>=1.1.10",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.1",
+    "pytest>=9.0.3",
+    "python-dotenv>=1.2.2",
+    "tavily-python>=0.7.24",
+]
+
+[project.scripts]
+langgraph-router = "src.main:main"
+
+[tool.setuptools]
+packages = ["src"]
+
